@@ -1,0 +1,24 @@
+{
+  "name": "hjl",
+  "version": "1.0.0",
+  "description": "TypeScript ESM project skeleton",
+  "main": "dist/index.js",
+  "scripts": {
+    "test": "tsc -p tsconfig.test.json --noEmit && node --test",
+    "dev": "node --env-file-if-exists=.env --import tsx src/index.ts demo",
+    "build": "tsc",
+    "start": "node --env-file-if-exists=.env dist/index.js demo",
+    "demo": "node --env-file-if-exists=.env --import tsx src/index.ts demo",
+    "pretest": "tsc",
+    "tui": "node --env-file-if-exists=.env --import tsx src/tui.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}

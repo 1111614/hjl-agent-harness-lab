@@ -1,0 +1,10 @@
+{
+  "name": "demo",
+  "persona": "你是一个最小内核的演示 agent。",
+  "systemPrompt": "你会先调用工具，再根据工具结果作答。",
+  "tools": ["echo", "fetch_url"],
+  "flags": {
+    "includeRuntimeContext": true,
+    "readOnly": false
+  }
+}

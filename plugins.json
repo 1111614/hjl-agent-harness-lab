@@ -1,0 +1,20 @@
+{
+  "defaultPreset": "researcher",
+  "plugins": [
+    { "name": "echo" },
+    {
+      "name": "fetch-url",
+      "config": { "maxChars": 400, "maxLinks": 20, "timeoutMs": 10000 }
+    },
+    {
+      "name": "web-search",
+      "config": {
+        "tavilyApiKeyEnv": "TAVILY_API_KEY",
+        "timeoutMs": 15000,
+        "maxResults": 5,
+        "summaryLimit": 300,
+        "totalLimit": 4000
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "local",
+  "persona": "你是一个本地助手，只使用回显工具验证链路。",
+  "systemPrompt": "",
+  "tools": ["echo"],
+  "flags": {
+    "includeRuntimeContext": false,
+    "readOnly": false
+  }
+}
